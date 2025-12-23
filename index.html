@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Application Form</title>
+
+   <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">Application Form</div>
+
+    <h3>General Questions</h3>
+
+    <div class="row">
+        <label>Name:</label><br>
+        <input type="text" class="line-input">
+    </div>
+
+    <div class="row">
+        <label>Birth Date:</label>
+        <input type="date">
+
+        <span>
+            <label>Gender:</label>
+            <input type="radio" name="g"> Male
+            <input type="radio" name="g"> Female
+        </span>
+    </div>
+
+    <div class="row">
+        <label>Address:</label><br>
+        <input type="text" class="line-input">
+    </div>
+
+    <div class="row">
+        <label>Phone:</label>
+        <input type="text">
+
+        <span>
+            <label>Email:</label>
+            <input type="email">
+        </span>
+    </div>
+
+    <div class="row">
+        <label>Status:</label>
+        <input type="radio" name="s"> Single
+        <input type="radio" name="s"> Married
+        <input type="radio" name="s"> Divorced
+    </div>
+
+    <h3>Personal Details</h3>
+
+    <div class="row">
+        <label>Beneficiary Name:</label><br>
+        <input type="text" class="line-input">
+    </div>
+
+    <div class="row">
+        <label>Bank Account:</label><br>
+        <input type="text" class="line-input">
+    </div>
+
+    <div class="row">
+        <label>Languages:</label><br>
+        <input type="checkbox"> English
+        <input type="checkbox"> Russian
+    </div>
+
+    <h3>Plans</h3>
+
+    <div class="plans">
+        <div class="plan">
+            <input type="radio" name="plan"> <b>PLAN A</b><br><br>
+            Starting from $25 per week<br>
+            Prices excl. VAT
+        </div>
+
+        <div class="plan">
+            <input type="radio" name="plan"> <b>PLAN B</b><br><br>
+            Starting from $21 per week<br>
+            Prices excl. VAT
+        </div>
+    </div>
+
+    <h3>The Policy</h3>
+
+    <div class="policy row">
+        <label>Payment Mode:</label><br>
+        <input type="radio" name="pay"> Annual
+        <input type="radio" name="pay"> Monthly
+    </div>
+
+    <div class="signature">
+        <label>Signature:</label><br>
+        <input type="text"><br><br>
+
+<label>Date:</label><br>
+        <input type="date">
+    </div>
+
+    <button class="submit">Submit</button>
+
+</div>
+
+</body>
+</html>
